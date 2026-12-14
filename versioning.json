@@ -1,0 +1,36 @@
+{
+  "buildTime": "2026-12-14T19:39:24.287Z",
+  "builtWith": {
+    "toolchain": "1.0.0-alpha.92",
+    "types": "1.0.0-alpha.92"
+  },
+  "repository": {
+    "name": "mangahub-paperback-0.9",
+    "description": "Independent MangaHub 0.9 extension for Paperback and LeafReader"
+  },
+  "sources": [
+    {
+      "name": "MangaHub",
+      "description": "MangaHub for Paperback 0.9 and LeafReader; maintained independently from the 0.8 extension.",
+      "version": "1.0.0",
+      "icon": "icon.png",
+      "language": "en",
+      "contentRating": "ADULT",
+      "badges": [],
+      "developers": [
+        {
+          "name": "laxan94",
+          "website": "https://github.com/laxan94/leafreader-mangahub-0.9",
+          "github": "https://github.com/laxan94"
+        }
+      ],
+      "capabilities": [
+        1,
+        64,
+        4,
+        16
+      ],
+      "id": "Mangahub"
+    }
+  ]
+}
